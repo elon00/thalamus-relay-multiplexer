@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms thalamus_relay_multiplexer_reentrancy_blocked
+#print axioms thalamus_relay_multiplexer_underpaid_rejected
+#print axioms thalamus_relay_multiplexer_zero_owner_rejected
+#print axioms thalamus_relay_multiplexer_mint_preserves_cap
+#print axioms thalamus_relay_multiplexer_mint_conserves_supply_diff
+end LeanVerify
